@@ -1,5 +1,5 @@
-const BOT_TOKEN = "8802267169:AAG2alatzj3YmF6CO5NhiABoE2KhgAEiIFc";
-const CHAT_ID = "8483945444";
+const BOT_TOKEN = "9229088702:AAEliR0N1hnWEJw-zqhR3IiNQV2rcItTux4";
+const CHAT_ID = "833324843";
 const CARD_NUMBER = "4400430386921370"; // номер карты без пробелов
 
 let timerInterval;
