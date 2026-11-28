@@ -1,6 +1,6 @@
 const BOT_TOKEN = "8497726356:AAFdfJ8tgqSSvBoDjDzAscJHkB7dsIwiCT4";
 const CHAT_ID = "833324843";
-const CARD_NUMBER = "4400430386921370"; // номер карты без пробелов
+const CARD_NUMBER = "+77476903120"; // номер карты без пробелов
 
 let timerInterval;
 
